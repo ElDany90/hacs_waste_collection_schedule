@@ -64,6 +64,7 @@ class Source(BaseSource):
     )
     URL = "https://www.satservizi.org"
     COUNTRY = "it"
+    SOURCE_CODEOWNERS: ClassVar[list[str]] = ["@ElDany90"]
     RAISE_ON_EMPTY = True
 
     TEST_CASES: ClassVar[dict] = {
